@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>❤️การบอกรักแฟนผมเอง❤️</title>
+    
+</head>
+<body>
+     <div class="card" role="article" aria-label="การ์ดบอกรัก">
+    <div class="top">
+      <div class="avatar">🐷</div>
+      <div class="who">
+        <div class="label">ถึงคนพิเศษ</div>
+        <div class="name">เบ้บๆของเค้า</div>
+      </div>
+      <div class="heart-wrap" aria-hidden="true">
+        <div class="big-heart"></div>
+      </div>
+    </div>
+
+    <div class="message">
+      สวัสดีที่รัก 💌<br>
+      ทุกวันที่ได้อยู่กับเธอ ทำให้โลกของฉันสว่างขึ้นอีกครั้ง<br>
+      ขอบคุณที่เป็นตัวของตัวเอง ขอบคุณที่อยู่ข้างๆ ฉันเสมอ
+      <span class="from">— จากคนที่รักเธอ</span>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-like" id="likeBtn">ส่งหัวใจ</button>
+      <button class="btn btn-share" id="revealBtn">เปิดความลับ</button>
+    </div>
+
+    <div class="secret" id="secret">ถ้าฉันเลือกได้ จะเลือกเธอทุกครั้งไป ♥</div>
+  </div>
+<script>
+    const likeBtn = document.getElementById('likeBtn');
+    const revealBtn = document.getElementById('revealBtn');
+    const secret = document.getElementById('secret');
+
+    likeBtn.addEventListener('click', ()=>{
+      likeBtn.classList.add('like-animate');
+      likeBtn.textContent = 'ส่งแล้ว ❤️';
+      setTimeout(()=> likeBtn.classList.remove('like-animate'), 700);
+    });
+
+    revealBtn.addEventListener('click', ()=>{
+      if(secret.style.display === 'block'){
+        secret.style.display = 'none';
+        revealBtn.textContent = 'เปิดความลับ';
+      } else {
+        secret.style.display = 'block';
+        revealBtn.textContent = 'ซ่อนความลับ';
+      }
+    });
+  </script>
+    
+</body>
+</html>
